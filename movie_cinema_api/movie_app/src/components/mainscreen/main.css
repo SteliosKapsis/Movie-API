@@ -1,0 +1,128 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, black, purple);
+  }
+  
+  .movie-grid-page {
+    min-height: 100vh;
+    padding: 20px;
+    color: white;
+  }
+  
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+  }
+  
+  .sign-in-btn {
+    padding: 10px 20px;
+    background-color: #d9d9d9;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .sign-in-btn:hover {
+    background-color: #bfbfbf;
+  }
+  
+  /* Movie Grid */
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 10 40px;
+  }
+  
+  /* Movie Card */
+  .movie-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .movie-poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background-color: #d9d9d9;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+  }
+  
+  .movie-poster:hover {
+    opacity: 0.8;
+  }
+  
+  .poster-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .movie-title {
+    margin-top: 10px;
+    font-size: 1.1rem;
+  }
+  
+/* General Profile Button Styling */
+.profile-btn {
+  padding: 10px 20px;
+  background-color: #4caf50; /* Green color for the profile button */
+  color: white;
+  border: none;
+  border-radius: 20px; /* Rounded edges */
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+/* Profile Button Hover Effect */
+.profile-btn:hover {
+  background-color: #45a049; /* Slightly darker green on hover */
+  transform: scale(1.05); /* Slight zoom on hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Darker shadow */
+}
+
+/* Profile Button Focus Effect */
+.profile-btn:focus {
+  outline: none; /* Removes default focus outline */
+  background-color: #3e8e41; /* Even darker green when focused */
+}
+
+.auth-buttons1 {
+  display: flex;
+  gap: 10px; /* Spacing between buttons */
+}
+
+.profile-btn1, .sign-out-btn1 {
+  background-color: #d3d3d3; /* Light gray background */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px; /* Fully rounded edges */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.profile-btn1:hover, .sign-out-btn1:hover {
+  background-color: #bfbfbf; /* Darker gray on hover */
+}

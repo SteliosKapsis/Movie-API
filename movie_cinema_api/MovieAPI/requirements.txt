@@ -1,0 +1,17 @@
+Django
+djangorestframework
+psycopg2-binary
+drf-spectacular
+django-stubs
+qrcode[pil]
+django-allauth
+dj-rest-auth
+PyJWT
+cryptography
+google-auth
+coreapi
+setuptools
+python-dotenv
+django-cors-headers
+sendgrid 
+django-sendgrid-v5

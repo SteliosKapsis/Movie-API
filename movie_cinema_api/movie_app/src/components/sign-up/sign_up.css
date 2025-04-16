@@ -1,0 +1,186 @@
+/* Unique Signup Page Background */
+.unique-signup-container {
+    background: linear-gradient(to bottom, black, purple);
+    color: #fff;
+    min-height: 100vh;
+    font-family: "Arial", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Unique Title */
+  .unique-signup-title {
+    font-size: 2.7rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 5px rgba(255, 255, 255, 0.3);
+  }
+  
+  /* Unique Form */
+  .unique-signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 320px;
+  }
+  
+  .unique-signup-input {
+    padding: 14px;
+    font-size: 1.05rem;
+    border: none;
+    border-radius: 7px;
+    background: #f8f8f8;
+    color: #111;
+    text-align: center;
+    outline: none;
+    transition: all 0.2s ease;
+  }
+  
+  .unique-signup-input:focus {
+    background: #ffffff;
+    border: 2px solid #6c933e;
+  }
+  
+  .unique-signup-input::placeholder {
+    color: #666;
+  }
+  
+  /* Unique Signup Button */
+  .unique-signup-button {
+    padding: 14px;
+    font-size: 1.2rem;
+    background: #6c933e;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .unique-signup-button:hover {
+    background: #5c7f35;
+    transform: scale(1.05);
+  }
+  
+  /* Unique Separator */
+  .unique-signup-separator {
+    margin: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .unique-signup-separator span {
+    background: #000;
+    padding: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+  }
+  
+  .unique-signup-separator::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: #999;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+  }
+  
+  /* Unique Social Buttons */
+  .unique-signup-social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 320px;
+  }
+  
+  .unique-signup-social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+  }
+  
+  .unique-signup-social-btn:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+  
+  .unique-signup-social-icon {
+    font-size: 1.3rem;
+  }
+  
+  /* Unique Facebook Button */
+  .unique-signup-facebook-btn {
+    background: #1877f2;
+    color: white;
+  }
+  
+  /* Unique Google Button */
+  .unique-signup-google-btn {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+  }
+  
+  /* Unique Apple Button */
+  .unique-signup-apple-btn {
+    background: black;
+    color: white;
+  }
+  
+  /* Unique Login Redirect */
+  .unique-signup-login-redirect {
+    margin-top: 18px;
+    font-size: 1rem;
+    text-align: center;
+  }
+  
+  .unique-signup-login-redirect span {
+    color: #6c933e;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .unique-signup-login-redirect span:hover {
+    text-decoration: underline;
+  }
+  
+  /* Success Popup */
+.success-popup {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(34, 197, 94, 0.9); /* Green color */
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  animation: fadeInOut 2s ease-in-out;
+}
+
+/* Popup animation */
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translate(-50%, -60%); }
+  20% { opacity: 1; transform: translate(-50%, -50%); }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -40%); }
+}

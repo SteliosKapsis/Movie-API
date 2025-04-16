@@ -1,0 +1,107 @@
+/* Movie Info Page Styles */
+
+.movie-info-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, black, purple);
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.movie-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent;
+}
+
+.movie-info-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.movie-info-header button {
+  padding: 10px 20px;
+  background-color: #d9d9d9;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+
+.movie-info-header button:hover {
+  background-color: #bfbfbf;
+}
+
+/* Main Content */
+.movie-info-content {
+  display: flex;
+  align-items: flex-start;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+/* Poster Section */
+.movie-info-poster {
+  flex: 1;
+  text-align: center;
+}
+
+.movie-info-poster img {
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  max-width: 100%;
+}
+
+/* Details Section */
+.movie-info-details {
+  flex: 2;
+  padding: 20px 0;
+}
+
+.movie-info-details h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.movie-info-details p {
+  margin: 5px 0;
+  font-size: 1.2rem;
+}
+
+.movie-info-details p strong {
+  font-weight: bold;
+}
+
+.movie-info-description {
+  margin: 20px 0;
+  line-height: 1.8;
+  font-size: 1rem;
+  color: #d0d0d0;
+}
+
+/* Book Now Button */
+.movie-info-button {
+  padding: 16px 40px;
+  background: #ffa500;
+  border: none;
+  border-radius: 50px;
+  color: #000;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 30px;
+  box-shadow: 0 4px 10px rgba(255, 165, 0, 0.4);
+}
+
+.movie-info-button:hover {
+  background: #e69500;
+  box-shadow: 0 6px 15px rgba(255, 165, 0, 0.6);
+}

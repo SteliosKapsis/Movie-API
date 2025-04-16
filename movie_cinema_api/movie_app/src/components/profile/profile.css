@@ -1,0 +1,296 @@
+/* Profile Page - Cool Glassmorphism Look */
+.profile-page {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(to bottom, black, purple);
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header Section */
+.profile-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent;
+}
+
+.profile-header h1 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #f5f5f5;
+}
+
+/* Content Layout */
+.profile-content {
+  display: flex;
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+/* Profile Left - Fixed Size, No Stretching */
+.profile-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+  
+  height: 570px; 
+  min-height: 570px; 
+  max-height: 570px; 
+}
+
+
+/* Avatar */
+.user-avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.user-avatar:hover {
+  transform: scale(1.15);
+}
+
+/* User Info */
+.avatar h2 {
+  margin-top: 15px;
+  font-size: 1.4rem;
+  color: #f5f5f5;
+}
+
+/* Send Email Button */
+.send-email-btn {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.send-email-btn:hover {
+  background: linear-gradient(to right, #dd2476, #ff512f);
+  transform: scale(1.05);
+}
+
+/* Update Profile Fields */
+.update-profile {
+  margin-top: 20px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.update-profile h3 {
+  font-size: 1.2rem;
+  color: #f5f5f5;
+  margin-bottom: 10px;
+}
+
+.update-profile input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.update-profile input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Update Button */
+.update-profile-btn {
+  background: linear-gradient(to right, #11998e, #38ef7d);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+
+/* Cancel Button */
+.cancel-profile-btn {
+  background: linear-gradient(to right, #11998e, #38ef7d);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-left: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.update-profile-btn:hover {
+  background: linear-gradient(to right, #38ef7d, #11998e);
+  transform: scale(1.05);
+}
+
+/* Right Section (Tickets) */
+.profile-right {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* Ticket Container - Smart Layout */
+.tickets-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Flexible & dynamic */
+  gap: 10px; /* Reduce space to fit more */
+  justify-content: center;
+  margin-top: 20px;
+  padding: 10px;
+  max-width: 100%;
+}
+
+/* Ticket Card - Adjust for Better Fit */
+.ticket-card {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  max-width: 220px; /* Smaller to fit more */
+  min-width: 180px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  padding: 12px;
+}
+
+
+
+.ticket-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Movie Poster */
+/* Movie Poster */
+.ticket-image {
+  width: 100%;
+  height: 140px; /* Reduced to fit more */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+/* Responsive Grid for Different Screens */
+@media (min-width: 1200px) {
+  .tickets-container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+/* Medium Screens - More Flexibility */
+@media (max-width: 1199px) and (min-width: 800px) {
+  .tickets-container {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  }
+}
+
+/* Small Screens - Allow Maximum Fit */
+@media (max-width: 799px) and (min-width: 500px) {
+  .tickets-container {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+}
+
+/* Mobile Phones - Keep 1 per row */
+@media (max-width: 499px) {
+  .tickets-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Ticket Details */
+.ticket-details {
+  padding: 12px;
+  font-size: 0.9rem;
+}
+
+.ticket-details p {
+  margin: 6px 0;
+}
+
+/* Barcode */
+.barcode {
+  height: 30px;
+  background: repeating-linear-gradient(90deg, #000, #000 10%, #fff 10%, #fff 20%);
+}
+
+/* QR Code */
+.qr-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.qr-image {
+  width: 120px;
+  height: 120px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.qr-image:hover {
+  transform: scale(1.1);
+}
+
+.qr-instructions {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 5px;
+}
+
+/* Profile Page Loaded Animation */
+.profile-page.loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Return Button */
+.return-psg {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  transition: transform 0.2s ease-in-out;
+}
+
+.return-psg:hover {
+  transform: scale(1.1);
+}

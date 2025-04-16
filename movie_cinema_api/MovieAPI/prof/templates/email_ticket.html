@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Movie Ticket</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+        .ticket-container {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 500px;
+            margin: auto;
+        }
+        .ticket-header {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .movie-title {
+            font-size: 20px;
+            color: #e74c3c;
+        }
+        .qr-code {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="ticket-container">
+        <p class="ticket-header">🎟 Your Movie Ticket 🎟</p>
+        <p>Hello <strong>{{ user_name }}</strong>, here are your ticket details:</p>
+        
+        {% for ticket in bookings %}
+        <div class="ticket">
+            <p class="movie-title">🎬 {{ ticket.movie_title }}</p>
+            <p><strong>Date:</strong> {{ ticket.date }}</p>
+            <p><strong>Time:</strong> {{ ticket.time }}</p>
+            <p><strong>Venue:</strong> {{ ticket.venue_name }}</p>
+            <p><strong>Seats:</strong> {{ ticket.seat_number }}</p>
+            
+            <!-- QR Code -->
+            <div class="qr-code">
+                <img src="http://localhost:8000/api/generate-qr/{{ ticket.booking_number }}/" alt="QR Code">
+            </div>
+        </div>
+        <hr>
+        {% endfor %}
+
+        <p>Enjoy your movie! 🍿</p>
+    </div>
+</body>
+</html>

@@ -35,13 +35,17 @@ npm install
 npm start
 ```
 
-Set the PostgreSQL credentials in `movie_cinema_api/MovieAPI/MovieAPI/settings.py` (`DATABASES`).
-
 ### Environment variables
+
+All configuration is read from `movie_cinema_api/MovieAPI/MovieAPI/.env` (template: `.env.example` in the same folder).
 
 | Variable | Used for |
 |---|---|
-| `GOOGLE_OAUTH_CLIENT_ID` | Google sign-in |
+| `DJANGO_SECRET_KEY` | Django's secret key (required) |
+| `DJANGO_DEBUG` | `True` for local development; defaults to `False` |
+| `DJANGO_ALLOWED_HOSTS` | Comma-separated hosts; defaults to `localhost,127.0.0.1` |
+| `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT` | PostgreSQL connection |
+| `GOOGLE_OAUTH_CLIENT_ID` | Google sign-in (required) |
 | `SENDGRID_API_KEY` | Sending ticket emails |
 
 ## Project structure

@@ -20,8 +20,8 @@ load_dotenv()
 GOOGLE_OAUTH_CLIENT_ID = os.environ.get('GOOGLE_OAUTH_CLIENT_ID')
 if not GOOGLE_OAUTH_CLIENT_ID:
     raise ValueError(
-        'GOOGLE_OAUTH_CLIENT_ID is missing.' 
-        'Have you put it in a file at core/.env ?'
+        'GOOGLE_OAUTH_CLIENT_ID is missing. '
+        'Copy MovieAPI/.env.example to MovieAPI/.env and fill it in.'
     )
 
 # We need these lines below to allow the Google sign in popup to work.
@@ -39,12 +39,17 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-@y8+^pbz1=re+_-*2_(p)=iqksr4qisq7^)^*jx&+4%y-p6x2b'
+SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY')
+if not SECRET_KEY:
+    raise ValueError(
+        'DJANGO_SECRET_KEY is missing. '
+        'Copy MovieAPI/.env.example to MovieAPI/.env and fill it in.'
+    )
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = os.environ.get('DJANGO_DEBUG', 'False').lower() == 'true'
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = os.environ.get('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
 
 
 # Application definition
@@ -111,11 +116,11 @@ WSGI_APPLICATION = 'MovieAPI.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'postgre',       
-        'USER': 'postgres',           
-        'PASSWORD': 'admin',        
-        'HOST': 'localhost',              
-        'PORT': '5432',                     
+        'NAME': os.environ.get('DB_NAME', 'postgre'),
+        'USER': os.environ.get('DB_USER', 'postgres'),
+        'PASSWORD': os.environ.get('DB_PASSWORD', ''),
+        'HOST': os.environ.get('DB_HOST', 'localhost'),
+        'PORT': os.environ.get('DB_PORT', '5432'),
     }
 }
 
